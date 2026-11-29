@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLACK TRIGGER | Thành phố New York</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#080808;color:#eee;overflow-x:hidden}
+header{
+ min-height:85vh;display:flex;flex-direction:column;
+ align-items:center;justify-content:center;text-align:center;
+ padding:30px 15px;background:linear-gradient(135deg,#080808,#31070c,#080808)
+}
+.logo{font-size:clamp(38px,8vw,85px);font-weight:900;letter-spacing:7px;color:#e3182b;
+ text-shadow:0 3px #76000c,0 8px 0 #390006,0 15px 25px #000;
+ animation:glow 3s infinite alternate}
+@keyframes glow{to{text-shadow:0 0 30px #e3182b,0 8px 0 #390006}}
+.tagline{margin:25px 0;color:#ccc;letter-spacing:3px}
+.btn{display:inline-block;padding:14px 28px;background:#bd1020;color:white;
+ border:1px solid #f33;cursor:pointer;text-decoration:none;font-weight:bold}
+.btn:hover{background:#f01830}
+nav{position:sticky;top:0;z-index:10;background:#090909ee;
+ border-bottom:1px solid #66101a;padding:15px;display:flex;
+ justify-content:center;gap:25px;flex-wrap:wrap}
+nav a{color:#ddd;text-decoration:none;font-size:14px}
+nav a:hover{color:#f22}
+section{padding:70px 20px;max-width:1100px;margin:auto}
+h2{text-align:center;color:#e51b2b;font-size:30px;margin-bottom:35px}
+.intro{text-align:center;line-height:1.9;color:#bbb}
+.members,.ranks{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.member,.rank,.rule,.form-box{background:#111;border:1px solid #4a1118;padding:22px;border-radius:8px}
+.member{text-align:center}
+.member h3,.rank h3{color:#ed2939;margin-bottom:10px}
+.member p,.rank p{color:#aaa;font-size:14px;line-height:1.6}
+.rank:hover{border-color:#f22;transform:translateY(-4px)}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.rule{color:#ccc;line-height:1.6}
+.rule b{color:#f04453;margin-right:7px}
+.form-box{max-width:700px;margin:auto;padding:28px}
+label{display:block;margin:17px 0 8px;color:#ddd}
+input,select,textarea{width:100%;padding:13px;background:#080808;color:white;
+ border:1px solid #4a2529;border-radius:4px}
+textarea{min-height:110px;resize:vertical}
+.accept{display:flex;align-items:flex-start;gap:10px;margin:20px 0;line-height:1.5}
+.accept input{width:auto;margin-top:4px}
+button:disabled{opacity:.5;cursor:not-allowed}
+#status{margin-top:15px;line-height:1.5}
+footer{text-align:center;padding:35px 15px;background:#050505;color:#777;border-top:1px solid #4a1118}
+.particle{position:fixed;top:-15px;width:4px;height:4px;border-radius:50%;
+ background:#ed2638;box-shadow:0 0 10px #f22;pointer-events:none;z-index:20;
+ animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) translateX(50px);opacity:0}}
+@media(max-width:600px){nav{gap:14px}.tagline{letter-spacing:1px}}
+/* ===== BLACK TRIGGER PREMIUM UPGRADE ===== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(circle at 50% 20%, rgba(130, 0, 0, 0.22), transparent 45%),
+        linear-gradient(135deg, #050505, #160000, #050505);
+    color: #fff;
+}
+
+section {
+    animation: sectionAppear 1s ease both;
+}
+
+h1, h2, h3 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+h1 {
+    color: #ff1a1a;
+    text-shadow: 0 0 10px #ff0000, 0 0 30px rgba(255, 0, 0, 0.5);
+}
+
+button, .btn {
+    transition: 0.3s ease;
+}
+
+button:hover, .btn:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.7);
+}
+
+nav a {
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #ff2929;
+    text-shadow: 0 0 12px red;
+}
+
+@keyframes sectionAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== END UPGRADE ===== */
+/* BLACK TRIGGER PREMIUM UPGRADE */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: radial-gradient(circle at center, #250000, #080808 75%);
+    color: white;
+}
+
+h1 {
+    color: #ff2020;
+    text-shadow: 0 0 10px red, 0 0 25px darkred;
+    letter-spacing: 3px;
+}
+
+h2 {
+    color: #ff3030;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+button, .btn {
+    transition: all 0.3s ease;
+}
+
+button:hover, .btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px red;
+}
+
+nav a:hover {
+    color: red;
+    text-shadow: 0 0 10px red;
+}
+
+section {
+    animation: fadeInSection 0.8s ease;
+}
+
+@keyframes fadeInSection {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== BLACK TRIGGER - NEW YORK EDITION ===== */
+
+:root {
+    --red: #e50914;
+    --dark-red: #650000;
+    --black: #070707;
+    --panel: #151515;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(ellipse at 50% 0%, #3b0000 0%, transparent 55%),
+        #070707 !important;
+    color: #eee;
+}
+
+/* HEADER */
+header#home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+    background:
+        linear-gradient(180deg, rgba(0,0,0,.35), #080000),
+        radial-gradient(ellipse at center, #650000 0%, #170000 45%, #050505 85%);
+    border-bottom: 2px solid var(--red);
+}
+
+.logo {
+    font-size: clamp(42px, 8vw, 90px) !important;
+    font-weight: 1000;
+    letter-spacing: 8px;
+    color: white !important;
+    text-shadow: 0 0 12px red, 0 0 35px #a00000;
+    animation: logoGlow 2s infinite alternate;
+}
+
+.tagline {
+    color: #ddd;
+    letter-spacing: 3px;
+    margin: 20px 0 30px;
+}
+
+/* NAVIGATION */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 18px;
+    background: rgba(5,5,5,.96);
+    border-bottom: 1px solid #710000;
+    backdrop-filter: blur(12px);
+}
+
+nav a {
+    color: white !important;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ff3030 !important;
+    text-shadow: 0 0 12px red;
+}
+
+/* SECTIONS */
+section {
+    padding: 75px 7%;
+    scroll-margin-top: 90px;
+}
+
+section h2 {
+    color: #ff3030;
+    text-align: center;
+    font-size: clamp(25px, 4vw, 38px);
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+    text-shadow: 0 0 15px #700000;
+}
+
+.intro {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    line-height: 2;
+    color: #ccc;
+    font-size: 17px;
+}
+
+/* CARDS */
+.members, .ranks {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.member, .rank, .rule, .form-box {
+    background: linear-gradient(145deg, #1b1b1b, #0c0c0c);
+    border: 1px solid #4b1010;
+    border-radius: 12px;
+    padding: 25px;
+    transition: .3s ease;
+}
+
+.member:hover, .rank:hover, .rule:hover {
+    transform: translateY(-6px);
+    border-color: #ff2020;
+    box-shadow: 0 8px 30px rgba(220,0,0,.2);
+}
+
+.member h3, .rank h3 {
+    color: #ff3939;
+    margin-bottom: 12px;
+}
+
+.member p, .rank p, .rule {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+/* RULES */
+.rules {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+}
+
+.rule b {
+    color: #ff3030;
+    margin-right: 8px;
+}
+
+/* FORM */
+.form-box {
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    box-shadow: 0 0 35px rgba(150,0,0,.12);
+}
+
+#applicationForm label {
+    display: block;
+    color: #eee;
+    margin: 18px 0 8px;
+}
+
+#applicationForm input:not([type="checkbox"]),
+#applicationForm select,
+#applicationForm textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    background: #090909;
+    color: white;
+    border: 1px solid #553030;
+    border-radius: 7px;
+    outline: none;
+}
+
+#applicationForm input:focus,
+#applicationForm select:focus,
+#applicationForm textarea:focus {
+    border-color: #ff2020;
+    box-shadow: 0 0 12px rgba(255,0,0,.25);
+}
+
+#applicationForm textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#applicationForm .accept {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.6;
+}
+
+/* BUTTONS */
+.btn, button.btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #a00000, #ed1010);
+    color: white !important;
+    border: 1px solid #ff4444;
+    border-radius: 7px;
+    padding: 14px 25px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover, button.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(255,0,0,.5);
+}
+
+button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+/* FOOTER */
+footer {
+    padding: 35px 15px;
+    text-align: center;
+    background: #030303;
+    border-top: 1px solid #710000;
+    color: #aaa;
+}
+
+/* ANIMATIONS */
+@keyframes logoGlow {
+    from { text-shadow: 0 0 10px #900, 0 0 20px #500; }
+    to { text-shadow: 0 0 18px red, 0 0 45px #900; }
+}
+
+@media (max-width: 600px) {
+    nav { gap: 4px; }
+    nav a { padding: 8px; font-size: 12px; }
+    section { padding: 50px 5%; }
+    .form-box { padding: 20px; }
+    .logo { letter-spacing: 3px; }
+}
+
+/* ===== END BLACK TRIGGER UPGRADE ===== */
+/* CHUYEN DOI CAC TRANG */
+section {
+    display: none;
+}
+
+header#home {
+    display: flex;
+}
+
+footer {
+    display: none;
+}
+
+nav a.active {
+    color: #ff3030 !important;
+    border-bottom: 2px solid red;
+}
+.members {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.member {
+    text-align: center;
+    min-width: 220px;
+}
+
+.member.leader {
+    order: -1;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto 15px;
+    border: 1px solid #ff3030;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.35);
+}
+</style>
+
+</head>
+
+<body>
+
+<header id="home">
+ <div class="logo">BLACK TRIGGER</div>
+ <p class="tagline">TRUNG THÀNH • TÔN TRỌNG • ĐOÀN KẾT</p>
+ 
+</header>
+
+<nav>
+ <a href="#home">TRANG CHỦ</a>
+ <a href="#about">GIỚI THIỆU</a>
+ <a href="#members">THÀNH VIÊN</a>
+ <a href="#ranks">CẤP BẬC</a>
+ <a href="#rules">NỘI QUY</a>
+ <a href="#apply">ĐĂNG KÝ</a>
+</nav>
+
+<section id="members">
+ <h2>ĐỘI NGŨ ĐIỀU HÀNH</h2>
+
+ <div class="members">
+
+  <div class="member leader">
+   <h3>THỦ LĨNH</h3>
+   <p>Nguyễn Tấn Sang</p>
+  </div>
+
+  <div class="member">
+   <h3>PHÓ THỦ LĨNH</h3>
+   <p>Phát</p>
+  </div>
+
+  <div class="member">
+   <h3>PHÓ THỦ LĨNH 2</h3>
+   <p>Thịnh</p>
+  </div>
+
+ </div>
+
+ <h2 style="margin-top:40px">DANH SÁCH THÀNH VIÊN</h2>
+
+ <div class="members" id="allMembers">
+  <div class="member">
+   <h3>THÀNH VIÊN</h3>
+   <p>Chưa có thành viên nào khác.</p>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <h2>CHÀO MỪNG ĐẾN VỚI BLACK TRIGGER</h2>
+ <p class="intro">
+ Chào mừng bạn đến với BLACK TRIGGER – cộng đồng nhập vai tại thành phố New York.
+ Chúng tôi đề cao tinh thần trung thành, tôn trọng và đoàn kết.
+ Mỗi thành viên đều là một phần quan trọng của gia đình BLACK TRIGGER.
+ </p>
+</section>
+
+
+ <h2>ĐỘI NGŨ ĐIỀU HÀNH</h2>
+ <div class="members">
+  <div class="member"><h3>THỦ LĨNH</h3><p>Người sáng lập và đứng đầu tổ chức.</p></div>
+  <div class="member"><h3>PHÓ THỦ LĨNH</h3><p>Hỗ trợ thủ lĩnh và quản lý hoạt động chung.</p></div>
+  <div class="member"><h3>THÀNH VIÊN</h3><p>Những người cùng xây dựng cộng đồng.</p></div>
+ </div>
+</section>
+
+<section id="ranks">
+ <h2>10 CẤP BẬC THÀNH VIÊN</h2>
+ <div class="ranks">
+  <div class="rank"><h3>01 · Thủ lĩnh tối cao</h3><p>Người có quyền điều hành cao nhất.</p></div>
+  <div class="rank"><h3>02 · Phó thủ lĩnh</h3><p>Người hỗ trợ và thay mặt thủ lĩnh điều hành.</p></div>
+  <div class="rank"><h3>03 · Cố vấn</h3><p>Người tư vấn và hỗ trợ ban lãnh đạo.</p></div>
+  <div class="rank"><h3>04 · Trưởng ban điều hành</h3><p>Phụ trách tổ chức các hoạt động.</p></div>
+  <div class="rank"><h3>05 · Đội trưởng</h3><p>Quản lý một nhóm thành viên.</p></div>
+  <div class="rank"><h3>06 · Đội phó</h3><p>Hỗ trợ đội trưởng quản lý nhóm.</p></div>
+  <div class="rank"><h3>07 · Người tuyển dụng</h3><p>Tiếp nhận và hướng dẫn thành viên mới.</p></div>
+  <div class="rank"><h3>08 · Người giám sát</h3><p>Hỗ trợ duy trì kỷ luật cộng đồng.</p></div>
+  <div class="rank"><h3>09 · Thành viên kỳ cựu</h3><p>Thành viên có kinh nghiệm và gắn bó lâu dài.</p></div>
+  <div class="rank"><h3>10 · Thành viên thử việc</h3><p>Người mới đang trong thời gian thử thách.</p></div>
+ </div>
+</section>
+
+<section id="rules">
+ <h2>10 ĐIỀU NỘI QUY</h2>
+ <div class="rules">
+  <div class="rule"><b>01.</b> Tôn trọng thủ lĩnh và các cấp bậc trong tổ chức.</div>
+  <div class="rule"><b>02.</b> Không tự ý sử dụng tên BLACK TRIGGER khi chưa được cho phép.</div>
+  <div class="rule"><b>03.</b> Không tiết lộ thông tin nội bộ khi chưa được cho phép.</div>
+  <div class="rule"><b>04.</b> Không gây chia rẽ hoặc tạo mâu thuẫn giữa các thành viên.</div>
+  <div class="rule"><b>05.</b> Không xúc phạm, quấy rối hoặc công kích cá nhân.</div>
+  <div class="rule"><b>06.</b> Tuân thủ quy định của máy chủ và trò chơi.</div>
+  <div class="rule"><b>07.</b> Không tự ý tuyển thành viên khi chưa được phân quyền.</div>
+  <div class="rule"><b>08.</b> Tham gia các hoạt động cộng đồng một cách có trách nhiệm.</div>
+  <div class="rule"><b>09.</b> Thông báo với ban quản lý trước khi rời tổ chức.</div>
+  <div class="rule"><b>10.</b> Vi phạm nội quy có thể bị cảnh cáo hoặc khai trừ.</div>
+ </div>
+</section>
+
+<section id="apply">
+ <h2>ĐĂNG KÝ GIA NHẬP BLACK TRIGGER</h2>
+ <div class="form-box">
+  <form id="applicationForm">
+   <label for="name">Tên nhân vật / Tên trong trò chơi</label>
+   <input id="name" name="name" required maxlength="60" placeholder="Nhập tên của bạn">
+
+   <label for="age">Độ tuổi</label>
+   <input id="age" name="age" type="number" min="13" max="99" required placeholder="Nhập độ tuổi">
+
+   <label for="discord">Tên tài khoản Discord</label>
+   <input id="discord" name="discord" required maxlength="60" placeholder="Nhập tên Discord">
+
+   <label for="role">Cấp bậc mong muốn</label>
+   <select id="role" name="role" required>
+    <option value="">-- Chọn cấp bậc --</option>
+    <option>Thủ lĩnh tối cao</option>
+    <option>Phó thủ lĩnh</option>
+    <option>Cố vấn</option>
+    <option>Trưởng ban điều hành</option>
+    <option>Đội trưởng</option>
+    <option>Đội phó</option>
+    <option>Người tuyển dụng</option>
+    <option>Người giám sát</option>
+    <option>Thành viên kỳ cựu</option>
+    <option>Thành viên thử việc</option>
+   </select>
+
+   <label for="reason">Lý do bạn muốn gia nhập</label>
+   <textarea id="reason" name="reason" required maxlength="1000" placeholder="Hãy giới thiệu bản thân và lý do muốn tham gia..."></textarea>
+
+   <label class="accept">
+    <input type="checkbox" id="rulesAccepted" required>
+    <span>TÔI ĐÃ ĐỌC VÀ ĐỒNG Ý VỚI TOÀN BỘ 10 ĐIỀU NỘI QUY CỦA BLACK TRIGGER.</span>
+   </label>
+
+   <button class="btn" id="submitBtn" type="submit">GỬI ĐƠN ĐĂNG KÝ</button>
+   <p id="status" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <p>© BLACK TRIGGER </p>
+ <p style="margin-top:8px">TRUNG THÀNH • TÔN TRỌNG • ĐOÀN KẾT</p>
+</footer>
+
+<script>
+function createParticle(){
+ const p=document.createElement("div");
+ p.className="particle";
+ p.style.left=Math.random()*100+"vw";
+ p.style.animationDuration=(3+Math.random()*5)+"s";
+ p.style.opacity=Math.random();
+ document.body.appendChild(p);
+ setTimeout(()=>p.remove(),8500);
+}
+setInterval(createParticle,180);
+
+const form=document.getElementById("applicationForm");
+const statusText=document.getElementById("status");
+const submitBtn=document.getElementById("submitBtn");
+
+form.addEventListener("submit",async function(event){
+ event.preventDefault();
+
+ const data={
+  name:document.getElementById("name").value.trim(),
+  age:document.getElementById("age").value,
+  discord:document.getElementById("discord").value.trim(),
+  role:document.getElementById("role").value,
+  reason:document.getElementById("reason").value.trim(),
+  rulesAccepted:document.getElementById("rulesAccepted").checked
+ };
+
+ submitBtn.disabled=true;
+ statusText.style.color="#ddd";
+ statusText.textContent="Đang gửi đơn đăng ký...";
+
+ try{
+  const response=await fetch("/api/apply",{
+   method:"POST",
+   headers:{"Content-Type":"application/json"},
+   body:JSON.stringify(data)
+  });
+
+  const result=await response.json();
+  if(!response.ok) throw new Error(result.message||"Không thể gửi đơn đăng ký.");
+
+  statusText.style.color="#55dd88";
+  statusText.textContent="Đăng ký thành công! Đơn của bạn đã được gửi.";
+  form.reset();
+ }catch(error){
+  statusText.style.color="#ff5968";
+  statusText.textContent=error.message||"Đã xảy ra lỗi. Vui lòng thử lại.";
+ }finally{
+  submitBtn.disabled=false;
+ }
+});
+</script>
+<script>
+function showPage(pageId) {
+    const header = document.getElementById("home");
+    const footer = document.querySelector("footer");
+
+    header.style.display = pageId === "home" ? "flex" : "none";
+
+    document.querySelectorAll("section").forEach(section => {
+        section.style.display =
+            section.id === pageId ? "block" : "none";
+    });
+
+    footer.style.display = "block";
+
+    document.querySelectorAll("nav a").forEach(link => {
+        link.classList.toggle(
+            "active",
+            link.getAttribute("href") === "#" + pageId
+        );
+    });
+
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+document.querySelectorAll("nav a").forEach(link => {
+    link.addEventListener("click", function(event) {
+        event.preventDefault();
+        const pageId = this.getAttribute("href").substring(1);
+        showPage(pageId);
+    });
+});
+
+showPage("home");
+</script>
+</body>
+</html>
